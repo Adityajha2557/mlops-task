@@ -1,0 +1,28 @@
+2026-03-25T06:35:27 [INFO] ============================================================
+2026-03-25T06:35:27 [INFO] Job started
+2026-03-25T06:35:27 [INFO] Args: input=data.csv, config=config.yaml, output=metrics.json, log=run.log
+2026-03-25T06:35:27 [INFO] Config loaded: seed=42, window=5, version=v1
+2026-03-25T06:35:27 [INFO] Random seed set: 42
+2026-03-25T06:35:27 [INFO] Dataset loaded: 10000 rows, columns=['open', 'high', 'low', 'close', 'volume']
+2026-03-25T06:35:27 [INFO] Computing rolling mean...
+2026-03-25T06:35:27 [INFO] Rolling mean computed: window=5, NaN rows=4
+2026-03-25T06:35:27 [INFO] Generating signal...
+2026-03-25T06:35:27 [INFO] Signal generated: 9996 valid rows, 4 excluded (warm-up NaNs)
+2026-03-25T06:35:27 [INFO] Metrics — rows_processed=9996, signal_rate=0.4991, latency_ms=45
+2026-03-25T06:35:27 [INFO] Metrics written to metrics.json
+2026-03-25T06:35:27 [INFO] Job completed successfully
+2026-03-25T06:35:27 [INFO] ============================================================
+2026-03-25T06:37:05 [INFO] ============================================================
+2026-03-25T06:37:05 [INFO] Job started
+2026-03-25T06:37:05 [INFO] Args: input=data.csv, config=config.yaml, output=metrics.json, log=run.log
+2026-03-25T06:37:05 [INFO] Config loaded: seed=42, window=5, version=v1
+2026-03-25T06:37:05 [INFO] Random seed set: 42
+2026-03-25T06:37:05 [INFO] Dataset loaded: 10000 rows, columns=['timestamp', 'open', 'high', 'low', 'close', 'volume_btc', 'volume_usd']
+2026-03-25T06:37:05 [INFO] Computing rolling mean...
+2026-03-25T06:37:05 [INFO] Rolling mean computed: window=5, NaN rows=4
+2026-03-25T06:37:05 [INFO] Generating signal...
+2026-03-25T06:37:05 [INFO] Signal generated: 9996 valid rows, 4 excluded (warm-up NaNs)
+2026-03-25T06:37:05 [INFO] Metrics — rows_processed=9996, signal_rate=0.4991, latency_ms=23
+2026-03-25T06:37:05 [INFO] Metrics written to metrics.json
+2026-03-25T06:37:05 [INFO] Job completed successfully
+2026-03-25T06:37:05 [INFO] ============================================================
